@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Presença | VEM</title>
+    <meta name="description" content="Sistema de Registro de Presença VEM - Rápido e Seguro.">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <main class="app-wrapper">
+        <!-- Tela de Formulário -->
+        <div id="registro-form-container" class="glass-container">
+            <header class="text-center mb-2">
+                <h1>Registro de Presença</h1>
+                <p style="color: var(--text-muted); font-size: 0.875rem;">Preencha os dados abaixo ou use o bot do WhatsApp.</p>
+            </header>
+
+            <form id="registro-form">
+                <div class="form-group">
+                    <label for="aluno_nome">Nome Completo</label>
+                    <input type="text" id="aluno_nome" name="aluno_nome" required placeholder="Ex: João da Silva">
+                </div>
+
+                <div class="form-group">
+                    <label for="aluno_telefone">WhatsApp (Apenas números)</label>
+                    <input type="tel" id="aluno_telefone" name="aluno_telefone" required placeholder="Ex: 5511999999999" pattern="[0-9]+">
+                </div>
+
+                <div class="form-group">
+                    <label for="aluno_matricula">Matrícula</label>
+                    <input type="text" id="aluno_matricula" name="aluno_matricula" required placeholder="Sua matrícula" pattern="[0-9]+">
+                </div>
+
+                <div class="form-group">
+                    <label for="aluno_faculdade">Faculdade / Instituição</label>
+                    <select id="aluno_faculdade" name="aluno_faculdade" required>
+                        <option value="" disabled selected>Carregando...</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="aluno_curso">Curso</label>
+                    <select id="aluno_curso" name="aluno_curso" required>
+                        <option value="" disabled selected>Carregando...</option>
+                    </select>
+                </div>
+
+                <div class="checkbox-group mt-2">
+                    <input type="checkbox" id="lgpd_aceito" name="lgpd_aceito" required>
+                    <label for="lgpd_aceito">Aceito o tratamento dos meus dados para fins de registro de presença neste evento. Os dados serão excluídos após o fim do processo.</label>
+                </div>
+
+                <button type="submit" class="btn mt-1">Confirmar Presença</button>
+            </form>
+        </div>
+
+        <!-- Tela de Sucesso (Oculta por padrão) -->
+        <div id="success-screen" class="glass-container hidden success-screen">
+            <div class="success-icon">
+                <svg viewBox="0 0 24 24">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+            </div>
+            <h2>Presença Confirmada!</h2>
+            <p style="color: var(--text-muted); font-size: 0.875rem;" class="mt-1">Seu registro foi salvo com sucesso. Você já pode fechar esta página.</p>
+        </div>
+    </main>
+
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>

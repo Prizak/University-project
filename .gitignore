@@ -1,0 +1,24 @@
+# Variáveis de ambiente (senhas/tokens)
+.env
+*.env
+
+# Banco de dados (dados pessoais — LGPD)
+*.db
+*.sqlite
+*.sqlite3
+
+# Fila offline
+*.jsonl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
